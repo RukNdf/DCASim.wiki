@@ -77,21 +77,22 @@ print(o.type)
 # Functions
 Functions in python can be treated as values and assigned to variables. 
 ```
-#function
-def f(v):
+#function with a default value of 'None'
+def f(v = None):
  print('v = '+str(v))
 
 f(1)
+f()
 f('a')
 
-def callFunction(f, v):
+def callFunction(f):
  #tests if variable f is a function
  if callable(f):
   #calls function
-  f(v)
+  f()
  else:
   print('not a function')
 
-callFunction(1,2)
-callFunction(f,2)
+callFunction(1)
+callFunction(f)
 ```
