@@ -46,3 +46,5 @@ Broadcast the event to all nodes connected to node. Requires a duplicate functio
 - `conditionalBroadcast(node, event, excludeFunc, duplicate=duplicateMSG)`
 
 Uses an exclude function to only broadcast to the connected nodes that pass the function. excludeFunc receives a possible destination node object and returns a boolean. 
+
+Can be used with a lambda function. e.g. `conditionalBroadcast(node, event, lambda n : n.type == 'acceptor')` to only broadcast to acceptors.
