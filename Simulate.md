@@ -11,21 +11,21 @@ Returns a log of the simulation.
 
 - initialEventList
 
-Initial eventList
+&nbsp;&nbsp;  Initial eventList
 - topology
 
-List of all [node objects](https://github.com/RukNdf/DCASim/wiki/Node)
+&nbsp;&nbsp; List of all [node objects](https://github.com/RukNdf/DCASim/wiki/Node)
 - topDict
 
-Dictionary of all [nodes](https://github.com/RukNdf/DCASim/wiki/Node) with the node name as the key
+&nbsp;&nbsp; Dictionary of all [nodes](https://github.com/RukNdf/DCASim/wiki/Node) with the node name as the key
 - alg
 
-Consensus algorithm function
+&nbsp;&nbsp; Consensus algorithm function
 
 - debugF
 
-[Debug function](https://github.com/RukNdf/DCASim/wiki/DebugF)
+&nbsp;&nbsp; [Debug function](https://github.com/RukNdf/DCASim/wiki/DebugF)
 
 - clean
 
-Boolean, cleans the eventList of all invalid keys. Shouldn't be needed with proper implementations. 
+&nbsp;&nbsp; Boolean, cleans the eventList of all invalid keys. Shouldn't be needed with proper implementations. 
