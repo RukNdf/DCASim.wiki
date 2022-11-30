@@ -14,10 +14,10 @@ Returns a log of the simulation.
 Initial eventList
 - topology
 
-List of all node objects
+List of all [node objects](https://github.com/RukNdf/DCASim/wiki/Node)
 - topDict
 
-Dictionary of all nodes with the object name as the key
+Dictionary of all [nodes](https://github.com/RukNdf/DCASim/wiki/Node) with the node name as the key
 - alg
 
 Consensus algorithm function
