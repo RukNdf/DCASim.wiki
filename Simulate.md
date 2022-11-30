@@ -11,7 +11,7 @@ Returns a log of the simulation.
 
 - initialEventList
 
-&nbsp;&nbsp;  Initial eventList
+&nbsp;&nbsp;  Initial [eventList](https://github.com/RukNdf/DCASim/wiki/Events)
 
 &nbsp;
 - topology
