@@ -24,7 +24,7 @@ Returns a log of the simulation.
 
 - debugF
 
-&nbsp;&nbsp; [Debug function](https://github.com/RukNdf/DCASim/wiki/DebugF)
+&nbsp;&nbsp; [Debug function](https://github.com/RukNdf/DCASim/wiki/DebugF), defaults to the bank [noDebug](https://github.com/RukNdf/DCASim/blob/main/base.py#L123) function 
 
 - clean
 
