@@ -4,6 +4,20 @@ The base file includes the [Msg](https://github.com/RukNdf/DCASim/blob/main/base
 
 The simulator expects the events to be in the eventList, a dictionary which maps the time (an int N >= 0) to the list of events. Timesteps without any events can be omitted from the list. 
 
+## Msg Object
+Msg has three attributes.
+- dstNode
+
+The name of the destination node. 
+
+- type
+
+The type of the message.
+
+- _id
+
+An unique identifier. 
+
 ## Example
 
 The following example initializes an eventList with one message of type "init" being received by node A at the start of the simulation and a similar message being received by nodes B and C 5 time units later. 
@@ -21,3 +35,10 @@ eventList = {0:[ev1], 5:[ev2, ev3]}
 ```
 
 Note that as the keys are just keys they don't need to be added in order. 
+
+## Functions 
+The base file has a function to simplify the creation of the eventList. 
+
+- `addLocalEvent(eventList, event, t)`
+
+Adds event to time t in the list. Requires the list to already be initialized (e.g. blank dictionary or a dictionary with entries) but t doesn't have to already be a key. 
